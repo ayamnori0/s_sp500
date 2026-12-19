@@ -18,9 +18,8 @@ The time series is constructed across two distinct data regimes, explicitly tagg
 | `Source` | Regime identifier: Reconstructed Quarterly TRI (1928–1988) or Official SP500 TRI (1989–Present). |
 | `PriceIndex` | Year-end closing level of the S&P 500 Price Index. |
 | `TotalReturnIndex` | Year-end closing level of the S&P 500 Total Return Index (inclusive of reinvested dividends). |
-| `Return` | Annual percentage price return, calculated as the YoY change in PriceIndex. |
-| `TotalReturn` | Annual percentage total return, calculated as the YoY change in TotalReturnIndex. |
-
+| `Return` | Annual price return expressed in decimal form, calculated as the YoY change in PriceIndex. |
+| `TotalReturn` | Annual total return expressed in decimal form, calculated as the YoY change in TotalReturnIndex. |
 
 
 
