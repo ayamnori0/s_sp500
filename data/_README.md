@@ -33,7 +33,7 @@ Daily market figures are sourced from Yahoo Finance (`yfinance`). While `PriceIn
 \text{Annual\_Dividend\_Factor} = \frac{1 + \text{TotalReturn}}{1 + \text{Return}}
 ```
 
-This annualized factor is subsequently compounded to a daily basis according to the number of **trading days** in each respective year.
+This annualized factor is subsequently adjusted to a daily basis according to the number of **trading days** in each respective year.
 
 ```python
 import pandas as pd
