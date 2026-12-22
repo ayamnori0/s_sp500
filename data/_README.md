@@ -24,18 +24,15 @@ The time series is constructed across two distinct data regimes, explicitly tagg
 
 
 # sp500_TotalReturnIndex
-This **Parquet** dataset provides closing S&P 500 levels across two columns: `PriceIndex` and `TotalReturnIndex` (which reflects reinvested dividends).
+This **Parquet** dataset provides official closing S&P 500 levels across two columns: `PriceIndex` and `TotalReturnIndex` (which reflects reinvested dividends).
 
-Daily market figures are sourced from Yahoo Finance (`yfinance`). While `PriceIndex` coverage begins on **December 30, 1927**, `TotalReturnIndex` records are only available starting **January 4, 1988**. Prior to this date, total return figures are approximated using daily price levels and an implied annual dividend yield derived from the `sp500_AnnualReturn` file via the following formula:
+Daily market figures are sourced from Yahoo Finance (`yfinance`). While `PriceIndex` coverage begins on **December 30, 1927**, `TotalReturnIndex` records are only available starting **January 4, 1988**. Prior to this date, total return figures are approximated using daily closing levels and an implied annual dividend factor derived from the `sp500_AnnualReturn` file via the following formula:
 
 ```math
-\(\text{Annual\_Dividend} = \frac{1 + \text{TotalReturn}}{1 + \text{Return}}\)
+\(\text{Annual\_Dividend\_Factor} = \frac{1 + \text{TotalReturn}}{1 + \text{Return}}\)
 ```
 
-This annualized factor is subsequently adjusted to a daily basis according to the number of **trading days** in each respective year.
-
-
-
+This annualized factor is subsequently compounded to a daily basis according to the number of **trading days** in each respective year.
 
 ```python
 import pandas as pd
