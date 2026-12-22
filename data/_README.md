@@ -30,7 +30,7 @@ This **Parquet** dataset provides official closing S&P 500 levels across two col
 Daily market figures are sourced from Yahoo Finance (`yfinance`). While `PriceIndex` coverage begins on **December 30, 1927**, `TotalReturnIndex` records are only available starting **January 4, 1988**. Prior to this date, total return figures are approximated using daily closing levels and an implied annual dividend factor derived from the `sp500_AnnualReturn` file via the following formula:
 
 ```math
-\(\text{Annual\_Dividend\_Factor} = \frac{1 + \text{TotalReturn}}{1 + \text{Return}}\)
+\text{Annual\_Dividend\_Factor} = \frac{1 + \text{TotalReturn}}{1 + \text{Return}}
 ```
 
 This annualized factor is subsequently compounded to a daily basis according to the number of **trading days** in each respective year.
