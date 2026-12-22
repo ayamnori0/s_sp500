@@ -1,6 +1,6 @@
 
 # sp500_AnnualReturn
-This dataset provides an annual historical time series of S&P 500 price and total returns from **1928** to the present.
+This dataset provides an annual historical time series of S&P 500 price and total returns from **1928** to the present. It is updated annually with year-end values.
 Because official S&P 500 Total Return Index (^SP500TR) data is unavailable on Yahoo Finance prior to 1989, earlier periods are backfilled using a quarterly dividend-reinvestment model.
 
 **Methodology & Data Lineage**
