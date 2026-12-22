@@ -23,6 +23,7 @@ The time series is constructed across two distinct data regimes, explicitly tagg
 
 
 
+
 # sp500_TotalReturnIndex
 This **Parquet** dataset provides official closing S&P 500 levels across two columns: `PriceIndex` and `TotalReturnIndex` (which reflects reinvested dividends).
 
